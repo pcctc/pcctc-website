@@ -38,7 +38,7 @@ Open **pcctc-website** and pick a section in the left sidebar:
 | Studies → Registries | the registry cards and the active substudies list on /registries |
 | Services | /services and the service cards on the homepage |
 | Engagement models | the "How we engage" cards at the top of /services |
-| About page → Management team, Scientific Oversight Committee, Participating sites, Key numbers | the matching blocks on /about, including optional team bios (key numbers also appear on the homepage) |
+| About page → Management team, Scientific Oversight Committee, Key numbers | the matching blocks on /about, including optional team bios (key numbers also appear on the homepage) |
 | Expertise page, Guiding principles page | the text on those two pages |
 | Working groups | the groups and publication lists on /workinggroups |
 | Media | images under `public/images/` |
@@ -73,7 +73,6 @@ the place to add a field, change a label, or reword the help text.
 | The studies list | `src/data/studies-featured.yaml`, `src/data/studies-active.yaml` |
 | Services | `src/data/services.yaml` |
 | Leadership / committee | `src/data/leadership.yaml`, `src/data/committee.yaml` |
-| Participating sites | `src/data/sites.yaml` |
 | Homepage / about stats | `src/data/stats.yaml` |
 | Research-site count (homepage, /about, /partner, search descriptions) | `src/data/homepage.yaml` |
 | Expertise and guiding-principles text | `src/data/expertise.yaml`, `src/data/guiding-principles.yaml` |

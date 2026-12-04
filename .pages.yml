@@ -42,12 +42,11 @@ content:
         options:
           min: 1
         description: >-
-          Round it down (200 for 214 sites), since the pages say "200+", "over 200" or "more
-          than 200". It shows in the homepage banner and bullet list, on /about and /partner,
-          and in search results. Keep it below the combined count of the two lists under About page →
-          Participating sites, since /about shows both. The Services page (registry bullet) and
-          the Expertise page (Our Consortium section) mention the number in their own text;
-          change those by hand.
+          Round it down (for example, 300 for 314 sites), since the pages say "300+", "over
+          300" or "more than 300". It shows in the homepage banner and bullet list, on /about
+          and /partner, and in search results. The Services page (registry bullet) and the
+          Expertise page (Our Consortium section) mention the number in their own text; change
+          those by hand.
 
   - name: news
     label: News
@@ -418,24 +417,6 @@ content:
             label: Chair
             type: boolean
             description: Turn on for the committee chair (adds a Chair badge).
-      - name: sites
-        label: Participating sites
-        description: The site lists on /about. The counts on the page are computed from these lists.
-        type: file
-        path: src/data/sites.yaml
-        format: yaml
-        operations:
-          delete: false
-        fields:
-          - name: domestic
-            label: United States
-            type: string
-            list: true
-          - name: international
-            label: International
-            type: string
-            list: true
-            description: Add the country in parentheses, e.g. "Alfred Health (Australia)".
       - name: stats
         label: Key numbers
         description: The headline statistics on the homepage and /about.

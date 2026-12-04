@@ -30,12 +30,12 @@ Pages CMS (see Key decisions); everything it edits is a plain text file in this 
   development, optional `nct`/`url`, `description`, optional `substudies` list of `title` +
   accrual `status`), rendered on /registries. Substudies from every registry appear in one
   "Active substudies" list under the platform text; remove one when its project closes.
-- **Leadership / committee / sites / stats / working-group publications** — the other
+- **Leadership / committee / stats / working-group publications** — the other
   `src/data/*.yaml` files. `working-groups.yaml` holds the publication lists (a group with no
   `publications` renders without that block). Leadership entries take an optional `bio`; when
   present the /about card becomes click-to-expand.
-- **Research-site count** — `src/data/homepage.yaml` (`sites`, a number) fills every "200+ /
-  over 200 / more than 200 research sites" phrase in the templates: the homepage banner,
+- **Research-site count** — `src/data/homepage.yaml` (`sites`, a number) fills every "N+ /
+  over N / more than N research sites" phrase in the templates: the homepage banner,
   bullet list and SEO description, the sitewide JSON-LD in `Seo.astro`, /about and /partner.
   `services.yaml` and `expertise.yaml` repeat the figure in CMS-edited text, which staff
   update by hand.
@@ -162,8 +162,14 @@ site and earlier copy said "Medidata Rave"; don't copy that back either.
   sites" stat tile was swapped for abstracts and papers on 2026-08-10, which left the figure
   hardcoded in six places Kris couldn't reach from the CMS. The number is now the CMS Homepage
   item; the banner and section text stay in code so the positioning language above stays in
-  step across pages. Keep the figure below the combined `sites.yaml` lists, since
-  /about shows both.
+  step across pages.
+- **/about no longer lists participating sites (2026-12-04).** The page had two dropdowns (US
+  and international, 214 sites from the old site, unchecked since July). Once the PCCTC began
+  citing 300+ sites, the lists contradicted the count just above them, ahead of industry RFPs.
+  Kris proposed dropping them, since the network changes too fast to keep a public list
+  accurate and he hadn't seen other CROs publish one; Rebecca Green agreed. The section now
+  ends with "A current list is available upon request", and `sites.yaml` and its CMS item were
+  deleted (the list is in git history).
 
 ## Development
 

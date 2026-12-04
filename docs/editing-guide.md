@@ -49,7 +49,6 @@ the site:
 | **Engagement models** | the "How we engage" cards at the top of /services |
 | **About page → Management team** | names, titles, headshots and short bios on /about |
 | **About page → Scientific Oversight Committee** | the committee list on /about |
-| **About page → Participating sites** | the US and international site lists on /about |
 | **About page → Key numbers** | the four big statistics on the homepage and /about |
 | **Expertise page** | the four sections of text on /expertise |
 | **Guiding principles page** | the numbered principles on /guidingprinciples |
@@ -139,7 +138,7 @@ Two kinds of posts exist on the site, and both are fine:
 - **A full post**: title, date, summary and a body written in the editor, with or without an
   external link.
 
-## Editing lists: studies, registries, services, team, sites, numbers, publications
+## Editing lists: studies, registries, services, team, numbers, publications
 
 These sections open as one long form with one card per item. The cards are numbered
 (Item #1, Item #2, ...) rather than titled, so to find a particular study or person use

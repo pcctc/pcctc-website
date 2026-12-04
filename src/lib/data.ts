@@ -102,8 +102,6 @@ export const consortiumStudies = () => load<Study[]>('studies-consortium.yaml');
 export const leadership = () => load<Leader[]>('leadership.yaml');
 export const committee = () => load<CommitteeMember[]>('committee.yaml');
 export const workingGroups = () => load<WorkingGroup[]>('working-groups.yaml');
-export const sites = () =>
-  load<{ domestic: string[]; international: string[] }>('sites.yaml');
 export const stats = () => load<{ value: string; label: string }[]>('stats.yaml');
 export const homepage = () => load<{ sites: number }>('homepage.yaml');
 export const expertise = () => load<ExpertiseSection[]>('expertise.yaml');

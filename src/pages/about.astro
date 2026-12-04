@@ -1,12 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
-import { leadership, committee, stats, sites, paragraphs, homepage } from '../lib/data';
+import { leadership, committee, stats, paragraphs, homepage } from '../lib/data';
 
 const team = leadership();
 const soc = committee();
 const st = stats();
-const siteList = sites();
 const siteCount = homepage().sites;
 ---
 
@@ -119,19 +118,6 @@ const siteCount = homepage().sites;
         medical centers, community hospitals, and research institutions. A current list is
         available upon request.
       </p>
-
-      <details class="sites-details">
-        <summary>United States <span>({siteList.domestic.length})</span></summary>
-        <ul class="sites-grid">
-          {siteList.domestic.map((s) => <li>{s}</li>)}
-        </ul>
-      </details>
-      <details class="sites-details">
-        <summary>International <span>({siteList.international.length})</span></summary>
-        <ul class="sites-grid">
-          {siteList.international.map((s) => <li>{s}</li>)}
-        </ul>
-      </details>
     </div>
   </section>
 </Base>
@@ -248,39 +234,5 @@ const siteCount = homepage().sites;
     border-radius: 999px;
   }
 
-  .sites-lede { color: var(--text-soft); margin-bottom: 2rem; }
-  .sites-details {
-    background: var(--paper);
-    border: 1px solid var(--line);
-    border-radius: var(--radius-sm);
-    margin-bottom: 1rem;
-    overflow: hidden;
-  }
-  .sites-details summary {
-    cursor: pointer;
-    padding: 1rem 1.25rem;
-    font-family: var(--font-display);
-    font-size: 1.15rem;
-    color: var(--ink-900);
-    list-style: none;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-  }
-  .sites-details summary::after { content: '+'; font-size: 1.4rem; color: var(--brand-500); }
-  .sites-details[open] summary::after { content: '–'; }
-  .sites-details summary span { color: var(--text-muted); font-family: var(--font-sans); font-size: 0.9rem; }
-  .sites-grid {
-    list-style: none;
-    margin: 0;
-    padding: 0 1.25rem 1.25rem;
-    columns: 3 16rem;
-    column-gap: 2rem;
-  }
-  .sites-grid li {
-    font-size: 0.9rem;
-    color: var(--text-soft);
-    padding: 0.3rem 0;
-    break-inside: avoid;
-  }
+  .sites-lede { color: var(--text-soft); }
 </style>
