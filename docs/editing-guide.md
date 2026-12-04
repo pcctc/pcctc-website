@@ -74,7 +74,7 @@ and search results all quote. The Services and Expertise pages mention the same 
 their own text, so update those by hand when it changes. The rest of the homepage's wording is
 part of the templates mentioned above.
 
-![The Homepage form: a single Number of research sites field set to 200, with help text below it](images/08-homepage.png)
+![The Homepage form: a single Number of research sites field set to 300, with help text below it](images/08-homepage.png)
 
 ## Editing something that already exists
 
