@@ -46,8 +46,8 @@ Open **pcctc-website** and pick a section in the left sidebar:
 A few things to know before you start:
 
 - **Saving publishes.** Each save becomes a commit to this repo, and the site rebuilds and goes
-  live about two minutes later. There is no draft state and no preview, so read your change
-  over before you save, then check the live page.
+  live about two minutes later. There is no preview (unsaved edits stay as a draft in your own
+  browser until you save), so read your change over before you save, then check the live page.
 - **A bad save can't take the site down.** If a change fails to build, the live site keeps
   showing the previous version and an issue is opened in this repo that notifies the
   maintainer. If your change hasn't appeared after five minutes, that's probably what happened.
@@ -55,8 +55,8 @@ A few things to know before you start:
   the full record lives in this repo's commit history, so the maintainer can restore any
   previous state.
 - **A new post's web address comes from its title.** "Just Published: ..." becomes
-  `/news/just-published-...`. The address is fixed when you first save (renaming would break
-  links and search rankings), so settle the title first.
+  `/news/just-published-...`. The address is fixed when you create the post (renaming would
+  break links and search rankings), so settle the title first.
 - **Don't edit the "Anchor" fields on existing entries.** On services, expertise sections and
   working groups they're part of web addresses that other pages link to.
 - **Only upload images PCCTC owns.** Headshots and our own graphics are fine; the old site's

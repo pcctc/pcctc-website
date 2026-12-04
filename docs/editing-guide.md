@@ -18,24 +18,28 @@ version and Travis is notified automatically.
 
 There is no password. Each time you sign in, a six-digit code is emailed to you.
 
-1. The first time, open the invitation email (subject: *Join "pcctc/pcctc-website" on
-   Pages CMS*) and click the link. After that, just go to **https://app.pagescms.org**.
+1. The first time, open the invitation email from Pages CMS and click the link in it. After
+   that, just go to **https://app.pagescms.org**.
 2. Type your email address and click **Continue with email**. Ignore the
-   "Sign in with GitHub" button; that's for developers.
-3. Check your inbox for an email with the subject *Your Pages CMS temporary code is 123456*
-   and type the six digits. Codes expire after five minutes; if yours has, click resend.
-4. You'll land on **pcctc-website**. Bookmark https://app.pagescms.org so you can come
-   straight back.
+   "Sign in with GitHub" and "Sign in with Google" buttons; those are for other kinds of
+   accounts.
+3. Check your inbox for an email with the subject *Your sign-in code is 123456* and type the
+   six digits. Codes expire after five minutes; if yours has, ask for a new one on the same
+   screen.
+4. You'll land on a list of projects. Open **pcctc-website**. Bookmark
+   https://app.pagescms.org so you can come straight back.
 
-![The Pages CMS sign-in form: a Sign in with GitHub button, then an Email box and a Continue with email button](images/01-sign-in.png)
+![The Pages CMS sign-in form: Sign in with GitHub and Sign in with Google buttons, then an Email box and a Continue with email button](images/01-sign-in.png)
 
 Tip: your email inbox is the key to the site, so keep it secure, and never forward a code
 to anyone.
 
 ## Finding your way around
 
-The sidebar on the left lists everything you can edit. Each item corresponds to a part of
-the site:
+The project opens on **Overview**, which has a quick link to every section, a list of recent
+saves by you and others (**Activity**), your unsaved **Drafts** (see "Drafts" below), and the
+pages you visited last. The sidebar on the left lists everything you can edit. Each item
+corresponds to a part of the site:
 
 | In the sidebar | What it changes on the site |
 |---|---|
@@ -55,7 +59,7 @@ the site:
 | **Working groups** | the working groups and their publication lists on /workinggroups |
 | **Media** | the image library (headshots, graphics) |
 
-![The sidebar: Homepage, News, Studies, Services, Engagement models, About page, Expertise page, Guiding principles page, Working groups, and Media](images/02-sidebar.png)
+![The sidebar: Overview, then Homepage, News, Studies, Services, Engagement models, About page, Expertise page, Guiding principles page, Working groups, and Media](images/02-sidebar.png)
 
 A few parts of the site are not in this list: the homepage text (apart from the number of
 research sites), the mission and history on /about, the /talent page, most of the Partner page, the privacy page, and the banner text at
@@ -84,13 +88,12 @@ Take a typo in a news post as the example.
    ("Search entries...") if you're looking for a specific one.
 2. Click the post. It opens as a form.
 3. Make your change.
-4. Click the green **Save** button at the top right. You'll briefly see "Saving your file",
-   then a confirmation. That's it; the site will update on its own (see "What happens after
-   you save" below).
+4. Click **Save** at the top right. That's it; the site will update on its own (see "What
+   happens after you save" below).
 
-![The News list: titles with dates, a search box, and a green Add an entry button](images/03-news-list.png)
+![The News list: titles with dates, a search box, and a New entry button](images/03-news-list.png)
 
-![A news post open for editing: Title, Date, Author, Summary, External link and Body fields, with the History and Save buttons at the top right](images/04-news-entry.png)
+![A news post open for editing: Title, Date, Author, Summary, External link and Body fields, with Save, a clock icon and a ⋮ menu at the top right](images/04-news-entry.png)
 
 Notes:
 
@@ -117,19 +120,17 @@ Notes:
 
 ## Adding a news post
 
-1. Click **News**, then the green **Add an entry** button at the top right.
-2. Type the title. The first time you save, the post's web address is made from it: a title
+1. Click **News**, then **New entry** at the top right.
+2. Type the title. When you create the post, its web address is made from the title: a title
    of *Just Published: Recruitment Strategies in the PROMISE Registry* gives
    `pcctc.org/news/just-published-recruitment-strategies-in-the-promise-registry`. The address
    can't be changed after that, because renaming would break links and search rankings, so
-   settle the title before your first save. You can still edit the title later; the address
-   keeps the original wording.
+   settle the title before you click **Create entry**. You can still edit the title later;
+   the address keeps the original wording.
 3. The date is set to today and the author is pre-filled; change either if needed. Fill in
-   the rest, write the body (or paste the external link), and **Save**. On a new post Save
-   is active from the start, so if you press it too early you'll be shown which required
-   fields are still empty.
+   the rest, write the body (or paste the external link), and click **Create entry**.
 
-![The New entry form, with today's date and the author already filled in](images/05-new-post.png)
+![The New entry form, with today's date and the author already filled in, and Cancel and Create entry buttons at the top right](images/05-new-post.png)
 
 Two kinds of posts exist on the site, and both are fine:
 
@@ -145,7 +146,7 @@ These sections open as one long form with one card per item. The cards are numbe
 your browser's Find (Cmd+F on a Mac, Ctrl+F on Windows) and type part of the name.
 
 - Edit any card and **Save** once at the end; you don't need to save after each item.
-- **Add an item** (at the bottom) adds a blank card.
+- **Add item** (at the bottom) adds a blank card.
 - Drag a card by the dotted handle on its left to reorder. The order here is the order on
   the site.
 - The trash icon on the right removes a card (it asks you to confirm). Removing a card from the list is
@@ -156,7 +157,7 @@ your browser's Find (Cmd+F on a Mac, Ctrl+F on Windows) and type part of the nam
 - The **Anchor** field on services, expertise sections and working groups is part of a web
   address that other pages link to. Leave it alone on existing items.
 
-![A study list form: numbered item cards with a drag handle on the left and a trash icon on the right, and a Collapse all link](images/06-list-form.png)
+![A study list form: numbered item cards, each with a drag handle on the left and a trash icon on the right, and a Collapse all link](images/06-list-form.png)
 
 ### Which list a study goes in
 
@@ -209,7 +210,7 @@ kept only what is clearly ours: the logo and the team headshots. If you're unsur
 image is ours to use, ask Travis. If we want decorative photography again, we'd license it
 in PCCTC's name or take our own.
 
-![The Media library: a team folder, the logo files, and an Upload button](images/07-media.png)
+![The Media library: a search box, a team folder, the logo files, and an Upload button](images/07-media.png)
 
 ## What happens after you save
 
@@ -219,33 +220,42 @@ in PCCTC's name or take our own.
    be showing you a copy it kept: hold **Shift** and click the reload button, or open the
    page in a private/incognito window. Browsers keep a copy for up to ten minutes.
 
-There is no draft mode and no preview: saving publishes. So read your change over before you
-save, and look at the live page afterwards. If you save something you didn't mean to, just
-edit it again and save; the fix publishes the same way.
+There is no preview: saving publishes. So read your change over before you save, and look at
+the live page afterwards. If you save something you didn't mean to, just edit it again and
+save; the fix publishes the same way.
+
+### Drafts
+
+While you edit, the editor keeps your unsaved changes as a draft in this browser on this
+computer. A **Draft** label appears at the top of the form, and the draft is listed under
+**Drafts** on the Overview page, so you can close the tab and pick up where you left off.
+Nobody else sees a draft, it isn't on the site, and it doesn't follow you to another
+computer. Saving clears it. To throw a draft away instead, open the menu beside it under
+**Drafts** and choose **Discard draft**.
 
 ## If something doesn't look right
 
 | What you see | What's going on | What to do |
 |---|---|---|
 | Save is greyed out | Nothing has changed yet (on an existing item, Save only lights up once something differs) | Make your change; if you already did, check it actually registered |
-| "Please fix the errors before saving" | A field has a red message under it | Scroll through the form and fix it (usually a link missing `https://`, or an empty required field) |
-| A red error after pressing Save | The save didn't go through. If the message says the file has changed, someone else saved the same item first | Reload the page and redo the change. If it keeps failing for another reason, something is broken on the site's side: take a screenshot and send it to Travis |
+| The save won't go through and a field shows a red message | Something in that field isn't valid | Fix it (usually a link missing `https://`, or an empty required field) |
+| An error after pressing Save | The save didn't go through; your changes are still in the form as a draft | Try again. If someone else saved the same item while you were editing, the editor shows both versions so you can choose. If it keeps failing, take a screenshot and send it to Travis |
 | Your change isn't on the site after 10 minutes | Usually your browser's cached copy; occasionally a failed rebuild | Shift+reload or a private window. Check the item's History shows your save (it will). If it's still missing after 20 minutes, the rebuild probably failed; Travis is notified automatically when that happens and the site keeps showing the previous version meanwhile, so a quick note to him is all that's needed |
 | You deleted or changed something by mistake | Nothing is lost; every save is kept | Edit and save again if it's quick. If it's a big one (a whole list gone), ask Travis to restore the earlier version; that takes him a minute |
-| No sign-in code arrives | Mail delay or spam filter | Wait a minute, check spam, then click resend. Codes expire after five minutes |
-| "Invite unavailable" or "This invitation link is invalid" | The invitation link was already used or has expired | Go to app.pagescms.org and sign in with your email as usual; if that fails, ask Travis for a fresh invitation |
+| No sign-in code arrives | Mail delay or spam filter | Wait a minute, check spam, then ask for a new code. Codes expire after five minutes |
+| The invitation link doesn't work | It was already used or has expired | Go to app.pagescms.org and sign in with your email as usual; if that fails, ask Travis for a fresh invitation |
 | A section you were told about isn't in the sidebar | The editor was already open when the section was added | Reload the page |
 | The editor looks broken or won't load | A hiccup on the editor's side | Reload the page; if that doesn't help, sign out and back in, or try another browser. If app.pagescms.org itself is down, your edits can wait; nothing is lost |
 
 ## Ground rules
 
 - Saving publishes. There's no preview, so proofread first.
-- A new post's web address comes from its title and is fixed at the first save.
+- A new post's web address comes from its title and is fixed when you create the post.
 - Don't edit **Anchor** fields on existing items.
 - Only PCCTC-owned images.
 - Keep the **Summary** different from the title.
-- If two people edit the same item at the same time, the second save fails with an error
-  (the file changed underneath it). Reload the page and make the change again.
+- If two people edit the same item at the same time, whoever saves second is shown both
+  versions before anything is overwritten.
 
 ## When to bring in Travis
 
@@ -275,7 +285,10 @@ message.
 
 - **Entry**: one item in a list, such as one news post.
 - **Filename**: the last part of a post's web address, ending in `.md`.
-- **Save**: record the change and publish it.
+- **Save**: record the change and publish it. On a new post the button says **Create entry**.
+- **Draft**: changes you haven't saved yet, kept only in your browser on this computer.
+- **Overview**: the page the project opens on, with quick links, recent activity and your
+  drafts.
 - **History**: the list of past saves for an item.
 - **Project Matrix**: the Airtable table (Operations > Project Matrix) that decides which
   studies appear under Studies managed by the PCCTC and which accrual status each shows.

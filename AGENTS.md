@@ -150,7 +150,11 @@ site and earlier copy said "Medidata Rave"; don't copy that back either.
   by design: the build is the safety net, and the CMS validates URLs/required fields before
   save. News posts can't be renamed from the CMS (slugs are SEO-stable). CMS saves reformat
   YAML cosmetically (quoting, line folding, `chair: false` written out) and strip YAML
-  comments, so don't put information in comments inside `src/data/*.yaml`.
+  comments, so don't put information in comments inside `src/data/*.yaml`. Pages CMS 3
+  (December 2026) moved project pages under `app.pagescms.org/github/...`, opens projects on
+  an Overview page, keeps unsaved edits as drafts in the editor's own browser, and added a paid
+  plan (roles, cloud storage); this project stays on the free plan. `docs/editing-guide.md`
+  and its screenshots were updated for it on 2026-12-04.
 - **News filenames come from the title (2026-11-19).** Pages CMS fills a visible Filename box
   once, from the still-empty form, so the box only ever showed `.md`, and Kris typed every
   filename by hand until this change. Claude wrote the editing guide's claim that the box fills
