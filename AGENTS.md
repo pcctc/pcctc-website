@@ -32,8 +32,9 @@ Pages CMS (see Key decisions); everything it edits is a plain text file in this 
   "Active substudies" list under the platform text; remove one when its project closes.
 - **Leadership / committee / stats / working-group publications** — the other
   `src/data/*.yaml` files. `working-groups.yaml` holds the publication lists (a group with no
-  `publications` renders without that block). Leadership entries take an optional `bio`; when
-  present the /about card becomes click-to-expand.
+  `publications` renders without that block). Its `body` is Markdown from the CMS rich-text
+  editor, rendered by `markdown()` in `src/lib/data.ts`. Leadership entries take an optional
+  `bio`; when present the /about card becomes click-to-expand.
 - **Research-site count** — `src/data/homepage.yaml` (`sites`, a number) fills every "N+ /
   over N / more than N research sites" phrase in the templates: the homepage banner,
   bullet list and SEO description, the sitewide JSON-LD in `Seo.astro`, /about and /partner.
@@ -174,6 +175,17 @@ site and earlier copy said "Medidata Rave"; don't copy that back either.
   accurate and he hadn't seen other CROs publish one; Rebecca Green agreed. The section now
   ends with "A current list is available upon request", and `sites.yaml` and its CMS item were
   deleted (the list is in git history).
+- **Working-group descriptions are rich text (2026-12-10).** Kris couldn't link the new PCWG4
+  video series from the PCWG text: the Description was a plain `text` field and the page
+  printed it as typed. It now uses the CMS `rich-text` editor (Markdown, like news bodies),
+  and /workinggroups renders it with `marked`, because Astro 7 only exposes its own Markdown
+  renderer to content-collection loaders. The other long-text fields (Expertise, Guiding
+  principles, bios, registry descriptions) stay plain text, one paragraph per line break,
+  until someone needs links there; switching one takes the same `.pages.yml` change plus
+  `markdown()` in its template. The editor can't hide its heading, table or image options, so
+  the field help asks editors to leave them out. `media: false` only turns off uploads: Image
+  then asks for a web address. Tried on a throwaway branch in the live CMS before the editing
+  guide described it.
 
 ## Development
 

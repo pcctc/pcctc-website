@@ -188,6 +188,14 @@ your browser's Find (Cmd+F on a Mac, Ctrl+F on Windows) and type part of the nam
 - **Engagement models** holds the "How we engage" cards at the top of /services. Each card
   has a title, bullet points, and a one-sentence closing note under the bullets.
 
+### Working group descriptions
+
+Each group's **Description** uses the same editor as a news post body. To add a link, select
+the words, click the link icon at the right end of the toolbar that appears, paste the full
+address (starting with `https://`) and click the check mark. Bold, italic and lists work too,
+and Enter starts a new paragraph. Leave out headings, images and tables: the group's name is
+already the heading, and the page isn't set up for the other two.
+
 ## Images
 
 - **Media** in the sidebar is the image library. Headshots live in the `team` folder. Drag

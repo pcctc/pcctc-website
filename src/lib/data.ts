@@ -1,4 +1,5 @@
 import yaml from 'js-yaml';
+import { marked } from 'marked';
 
 // Inline every YAML data file at build time (no runtime fs access).
 const raw = import.meta.glob('../data/*.yaml', {
@@ -77,6 +78,7 @@ export interface WorkingGroup {
   id: string;
   name: string;
   abbr: string;
+  /** Markdown from the CMS rich-text editor, so it can carry links; render with `markdown()`. */
   body: string;
   /** Optional; new groups may not have publications yet. */
   publications?: Publication[];
@@ -114,3 +116,6 @@ export const paragraphs = (text: string) =>
     .split(/\n+/)
     .map((s) => s.trim())
     .filter(Boolean);
+
+// Pages CMS `rich-text` fields save Markdown. Raw HTML in them passes through, as in news posts.
+export const markdown = (text: string) => marked.parse(text, { async: false });

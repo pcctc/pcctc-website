@@ -76,7 +76,7 @@ the place to add a field, change a label, or reword the help text.
 | Homepage / about stats | `src/data/stats.yaml` |
 | Research-site count (homepage, /about, /partner, search descriptions) | `src/data/homepage.yaml` |
 | Expertise and guiding-principles text | `src/data/expertise.yaml`, `src/data/guiding-principles.yaml` |
-| Working-group publications | `src/data/working-groups.yaml` |
+| Working-group descriptions (Markdown) and publications | `src/data/working-groups.yaml` |
 | Colors, fonts, spacing | `src/styles/global.css` (design tokens under `:root`) |
 
 Pushing to `main` deploys, the same as a CMS save.

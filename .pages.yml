@@ -519,9 +519,15 @@ content:
         required: true
       - name: body
         label: Description
-        type: text
+        type: rich-text
         required: true
-        description: Press Enter to start a new paragraph.
+        description: >-
+          Select text to make it bold or italic or to add a link, and press Enter to start a new
+          paragraph. Leave out headings (the group's name is already the heading), images and
+          tables.
+        options:
+          format: markdown
+          media: false
       - name: publications
         label: Publications
         type: object
