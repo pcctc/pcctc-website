@@ -1,98 +1,152 @@
 - id: pcwg
   name: Prostate Cancer Working Group
   abbr: PCWG
-  body: |-
-    Advances in imaging, molecular phenotyping, precision biomarkers, and expanding therapeutics present new opportunities and challenges in the treatment of advanced prostate cancer. The Prostate Cancer Working Group (PCWG) brings together international leaders across clinical oncology, translational science, nuclear medicine, radiology, and biostatistics to align trial design and therapeutic development around the evolving understanding of the disease.
+  body: >-
+    Advances in imaging, molecular phenotyping, precision biomarkers, and
+    expanding therapeutics present new opportunities and challenges in the
+    treatment of advanced prostate cancer. The Prostate Cancer Working Group
+    (PCWG) brings together international leaders across clinical oncology,
+    translational science, nuclear medicine, radiology, and biostatistics to
+    align trial design and therapeutic development around the evolving
+    understanding of the disease.
 
-    In its most recent iteration, PCWG4 updated recommendations on patient and tumor characterization, disease state terminology, imaging criteria including PSMA-PET, biomarker-based eligibility, and patient-reported outcomes, extending guidance into earlier androgen pathway modulator–naïve and –sensitive disease states.
 
-    PCWG members develop rigorous, evidence-based standards for clinical trial conduct that reflect a heterogeneous and diverse patient population, with the goal of maximizing survival and quality-of-life benefits for the patients most likely to benefit from emerging therapies.
+    In its most recent iteration, PCWG4 updated recommendations on patient and
+    tumor characterization, disease state terminology, imaging criteria
+    including PSMA-PET, biomarker-based eligibility, and patient-reported
+    outcomes, extending guidance into earlier androgen pathway modulator–naïve
+    and –sensitive disease states. A PCCTC-produced educational video series on
+    PCWG4 is now available on YouTube.
+
+
+    PCWG members develop rigorous, evidence-based standards for clinical trial
+    conduct that reflect a heterogeneous and diverse patient population, with
+    the goal of maximizing survival and quality-of-life benefits for the
+    patients most likely to benefit from emerging therapies.
   publications:
     - authors: Armstrong AJ, Morris MJ, Abida W, et al.
-      title: "Trial Design and Objectives for Patients With Prostate Cancer: Recommendations From the Prostate Cancer Working Group 4"
+      title: >-
+        Trial Design and Objectives for Patients With Prostate Cancer:
+        Recommendations From the Prostate Cancer Working Group 4
       journal: Journal of Clinical Oncology
       year: 2026
       url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13132095/
     - authors: Scher HI, Morris MJ, Stadler WM, et al.
-      title: "Trial Design and Objectives for Castration-Resistant Prostate Cancer: Updated Recommendations From the Prostate Cancer Clinical Trials Working Group 3"
+      title: >-
+        Trial Design and Objectives for Castration-Resistant Prostate Cancer:
+        Updated Recommendations From the Prostate Cancer Clinical Trials Working
+        Group 3
       journal: Journal of Clinical Oncology
       year: 2016
       url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4872347/
     - authors: Scher HI, Halabi S, Tannock I, et al.
-      title: "Design and end points of clinical trials for patients with progressive prostate cancer and castrate levels of testosterone: recommendations of the Prostate Cancer Clinical Trials Working Group"
+      title: >-
+        Design and end points of clinical trials for patients with progressive
+        prostate cancer and castrate levels of testosterone: recommendations of
+        the Prostate Cancer Clinical Trials Working Group
       journal: Journal of Clinical Oncology
       year: 2008
       url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4010133/
     - authors: Scher HI, Eisenberger M, D'Amico AV, et al.
-      title: "Eligibility and Outcomes Reporting Guidelines for Clinical Trials for Patients in the State of a Rising Prostate-Specific Antigen: Recommendations From the Prostate-Specific Antigen Working Group"
+      title: >-
+        Eligibility and Outcomes Reporting Guidelines for Clinical Trials for
+        Patients in the State of a Rising Prostate-Specific Antigen:
+        Recommendations From the Prostate-Specific Antigen Working Group
       journal: Journal of Clinical Oncology
       year: 2004
       url: https://ascopubs.org/doi/10.1200/JCO.2004.07.099
     - authors: Bubley GJ, Carducci M, Dahut W, et al.
-      title: "Eligibility and Response Guidelines for Phase II Clinical Trials in Androgen-Independent Prostate Cancer: Recommendations From the Prostate-Specific Antigen Working Group"
+      title: >-
+        Eligibility and Response Guidelines for Phase II Clinical Trials in
+        Androgen-Independent Prostate Cancer: Recommendations From the
+        Prostate-Specific Antigen Working Group
       journal: Journal of Clinical Oncology
       year: 1999
       url: https://ascopubs.org/doi/10.1200/JCO.1999.17.11.3461
-
 - id: ggwg
   name: Germline Genetics Working Group
   abbr: GGWG
   body: >-
-    Advances in germline genetics, and related therapeutic opportunities, present new
-    opportunities and challenges in prostate cancer and other hereditary cancers. Composed
-    of leaders across multiple disciplines, the PCCTC Germline Genetics Working Group
-    (GGWG) was formed in 2017 to create a collaborative clinical and research culture
-    aligned around germline genetics and targeted therapeutics. GGWG members develop
-    creative, scalable strategies to deliver high-quality personalized genetics care to
-    patients.
+    Advances in germline genetics, and related therapeutic opportunities,
+    present new opportunities and challenges in prostate cancer and other
+    hereditary cancers. Composed of leaders across multiple disciplines, the
+    PCCTC Germline Genetics Working Group (GGWG) was formed in 2017 to create a
+    collaborative clinical and research culture aligned around germline genetics
+    and targeted therapeutics. GGWG members develop creative, scalable
+    strategies to deliver high-quality personalized genetics care to patients.
   publications:
     - authors: Weise N, Shaya J, Javier-Desloges J, et al.
-      title: Disparities in germline testing among racial minorities with prostate cancer
+      title: >-
+        Disparities in germline testing among racial minorities with prostate
+        cancer
       journal: Prostate Cancer and Prostatic Diseases
       year: 2022
       url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8590439/
     - authors: Szymaniak BM, Facchini LA, Giri VN, et al.
-      title: "Practical Considerations and Challenges for Germline Genetic Testing in Patients With Prostate Cancer: Recommendations From the Germline Genetics Working Group of the PCCTC"
+      title: >-
+        Practical Considerations and Challenges for Germline Genetic Testing in
+        Patients With Prostate Cancer: Recommendations From the Germline
+        Genetics Working Group of the PCCTC
       journal: JCO Oncology Practice
       year: 2020
       url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7735040/
     - authors: Kwon DH, Borno HT, Cheng HH, et al.
-      title: Ethnic disparities among men with prostate cancer undergoing germline testing
+      title: >-
+        Ethnic disparities among men with prostate cancer undergoing germline
+        testing
       journal: Urologic Oncology
       year: 2020
       url: https://www.sciencedirect.com/science/article/pii/S1078143919303618
     - authors: Paller CJ, Antonarakis ES, Beer TM, et al.
-      title: "Germline Genetic Testing in Advanced Prostate Cancer; Practices and Barriers: Survey Results from the Germline Genetics Working Group of the PCCTC"
+      title: >-
+        Germline Genetic Testing in Advanced Prostate Cancer; Practices and
+        Barriers: Survey Results from the Germline Genetics Working Group of the
+        PCCTC
       journal: Clinical Genitourinary Cancer
       year: 2019
       url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6662206/
     - authors: Carlo MI, Giri VN, Paller CJ, et al.
-      title: "Evolving Intersection Between Inherited Cancer Genetics and Therapeutic Clinical Trials in Prostate Cancer: A White Paper From the Germline Genetics Working Group of the PCCTC"
+      title: >-
+        Evolving Intersection Between Inherited Cancer Genetics and Therapeutic
+        Clinical Trials in Prostate Cancer: A White Paper From the Germline
+        Genetics Working Group of the PCCTC
       journal: JCO Precision Oncology
       year: 2018
       url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6370313/
-
 - id: eopc
   name: Early Onset Prostate Cancer Working Group
   abbr: EOPC
   body: >-
-    Rising incidence rates and unique clinical challenges among younger men with prostate
-    cancer underscore the need for specialized care approaches. Composed of leaders across
-    multiple disciplines, the PCCTC Early Onset Prostate Cancer Working Group (EOPC) was
-    formed in 2026 to advance clinical care, research, and quality of life for men
-    diagnosed with prostate cancer at an early age. EOPC Working Group members are
-    developing evidence-based guidelines and age-appropriate care pathways that address
-    the distinct biological, treatment, and survivorship needs of younger patients facing
+    Rising incidence rates and unique clinical challenges among younger men with
+    prostate cancer underscore the need for specialized care approaches.
+    Composed of leaders across multiple disciplines, the PCCTC Early Onset
+    Prostate Cancer Working Group (EOPC) was formed in 2026 to advance clinical
+    care, research, and quality of life for men diagnosed with prostate cancer
+    at an early age. EOPC Working Group members are developing evidence-based
+    guidelines and age-appropriate care pathways that address the distinct
+    biological, treatment, and survivorship needs of younger patients facing
     decades of life with and beyond prostate cancer.
-  publications: []
-
 - id: adt-sparing
   name: ADT Sparing/Limiting Working Group
   abbr: ADT
-  body: |-
-    The ADT Sparing/Limiting Working Group is a multidisciplinary collaboration of leading prostate cancer investigators focused on advancing innovative treatment strategies that reduce, optimize, or potentially replace androgen deprivation therapy (ADT) for selected patients.
+  body: >-
+    The ADT Sparing/Limiting Working Group is a multidisciplinary collaboration
+    of leading prostate cancer investigators focused on advancing innovative
+    treatment strategies that reduce, optimize, or potentially replace androgen
+    deprivation therapy (ADT) for selected patients.
 
-    The group is evaluating ADT-sparing and ADT-limiting approaches across the full spectrum of prostate cancer clinical states, with the goal of identifying key research gaps, defining clinically meaningful trial endpoints, exploring biomarker-driven patient selection, and developing novel study designs that balance treatment efficacy with patient-centered outcomes.
 
-    Through evidence synthesis, stakeholder engagement, and collaborative scientific discussion, the Working Group aims to produce a comprehensive white paper, establish a research roadmap for investigators and sponsors, and foster the development of multicenter clinical trials that challenge traditional treatment paradigms and advance the next generation of prostate cancer care.
-  publications: []
+    The group is evaluating ADT-sparing and ADT-limiting approaches across the
+    full spectrum of prostate cancer clinical states, with the goal of
+    identifying key research gaps, defining clinically meaningful trial
+    endpoints, exploring biomarker-driven patient selection, and developing
+    novel study designs that balance treatment efficacy with patient-centered
+    outcomes.
+
+
+    Through evidence synthesis, stakeholder engagement, and collaborative
+    scientific discussion, the Working Group aims to produce a comprehensive
+    white paper, establish a research roadmap for investigators and sponsors,
+    and foster the development of multicenter clinical trials that challenge
+    traditional treatment paradigms and advance the next generation of prostate
+    cancer care.
